@@ -1,50 +1,44 @@
-<!--
-GitHub Profile README for wsjwong
-Tip: This repo must be named exactly "wsjwong" for GitHub to show it on your profile.
--->
+# Hi, I'm Waisun Joe 👋
 
-<h1 align="center">Joe Wong</h1>
-<p align="center">
-  Builder in the UK. I like simple products, privacy‑friendly analytics, and small tools that save time.
-</p>
+📍 UK ↔️ Hong Kong | SaaS Founder | Growth + Data Analyst
 
-<p align="center">
-  <a href="https://simplemetrics.xyz"><img alt="SimpleMetrics" src="https://img.shields.io/badge/SimpleMetrics-simplemetrics.xyz-111?style=for-the-badge&logo=googleanalytics&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/wsjwong/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-wsjwong-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Postgres](https://img.shields.io/badge/-Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
----
+I build products, then obsess over distribution: activation, retention, and measurable growth.
 
-## What I’m doing
-
-- Building **[SimpleMetrics](https://simplemetrics.xyz)**
-- Exploring privacy‑first analytics (Umami, self‑hosted setups, data portability)
-- Shipping small utilities when I hit annoying workflow problems
-
-## Selected projects
-
-- **[umami-cloud-import](https://github.com/wsjwong/umami-cloud-import)** — export Umami Cloud CSV and import into self‑hosted Umami (Postgres/Neon)
-- **[ng-store](https://github.com/wsjwong/ng-store)** — lightweight responsive store app (AngularJS + simpleCart.js + Bootstrap)
-- **[christmas-gift-exchange](https://github.com/wsjwong/christmas-gift-exchange)** — 聖誕交換禮物抽獎工具 / Christmas Gift Exchange Tool
-
-## Notes / principles
-
-- Prefer boring, understandable solutions
-- Make the “happy path” fast
-- Keep tracking respectful (privacy by default)
-
-## Find me
-
-- LinkedIn: https://www.linkedin.com/in/wsjwong/
-- Website: https://simplemetrics.xyz
+- 🌐 **Site:** https://wsjwong.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/wsjwong/
 
 ---
 
-<details>
-  <summary>GitHub stats</summary>
-  <br />
-  <p align="left">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=wsjwong&show_icons=true&hide_title=true" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wsjwong&layout=compact" />
-  </p>
-</details>
+## What I’m Doing
+
+- Shipping product features (fast, small iterations)
+- Running growth experiments (landing pages, pricing, messaging, channels)
+- Measuring everything (funnels, cohorts, retention, attribution)
+- Turning messy usage + revenue data into decisions
+
+---
+
+## Open Source / Tools
+
+- 🧾 **umami-cloud-import** — export Umami Cloud CSV and import into self-hosted Umami (Postgres/Neon)  
+  https://github.com/wsjwong/umami-cloud-import
+
+- 📄 **rearrange-pdf-pages-free** — free, privacy-focused PDF page rearranger/editor (in-browser processing)  
+  https://github.com/wsjwong/rearrange-pdf-pages-free
+
+- 📦 **ng-store** (archived) — lightweight store app without a database (AngularJS + simpleCart.js + Bootstrap)  
+  https://github.com/wsjwong/ng-store
+
+---
+
+## Latest Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [9 Months Running Rewardful, $261 Spent with Zero Conversions](https://wsjwong.com/blog/9-months-running-rewardful-261-spent-with-zero-conversions/)
+- [AI will eat up the whole information category](https://wsjwong.com/blog/ai-will-eat-up-the-whole-information-category/)
+<!-- BLOG-POST-LIST:END -->
