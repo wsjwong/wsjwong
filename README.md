@@ -1,4 +1,4 @@
-# Hi, I'm Waisun Joe 👋
+# Hi, I'm Joe 👋
 
 📍 UK ↔️ Hong Kong | SaaS Founder | Growth + Data Analyst
 
