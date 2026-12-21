@@ -25,14 +25,17 @@ I build products, then obsess over distribution: activation, retention, and meas
 
 ## Open Source / Tools
 
+- 📊 **research** — the data and Python behind my writing at wsjwong.com  
+  https://github.com/wsjwong/research
+
+- 🔒 **privacy-settings-uk** — agent skill that checks ad tracking and data sharing across 30 UK service groups, without giving up your offers  
+  https://github.com/wsjwong/privacy-settings-uk
+
 - 🧾 **umami-cloud-import** — export Umami Cloud CSV and import into self-hosted Umami (Postgres/Neon)  
   https://github.com/wsjwong/umami-cloud-import
 
 - 📄 **rearrange-pdf-pages-free** — free, privacy-focused PDF page rearranger/editor (in-browser processing)  
   https://github.com/wsjwong/rearrange-pdf-pages-free
-
-- 📦 **ng-store** (archived) — lightweight store app without a database (AngularJS + simpleCart.js + Bootstrap)  
-  https://github.com/wsjwong/ng-store
 
 ---
 
