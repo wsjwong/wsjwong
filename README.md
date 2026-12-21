@@ -34,14 +34,6 @@ I build products, then obsess over distribution: activation, retention, and meas
 - 🧾 **umami-cloud-import** — export Umami Cloud CSV and import into self-hosted Umami (Postgres/Neon)  
   https://github.com/wsjwong/umami-cloud-import
 
-- 📄 **rearrange-pdf-pages-free** — free, privacy-focused PDF page rearranger/editor (in-browser processing)  
-  https://github.com/wsjwong/rearrange-pdf-pages-free
-
 ---
 
-## Latest Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [9 Months Running Rewardful, $261 Spent with Zero Conversions](https://wsjwong.com/blog/9-months-running-rewardful-261-spent-with-zero-conversions/)
-- [AI will eat up the whole information category](https://wsjwong.com/blog/ai-will-eat-up-the-whole-information-category/)
-<!-- BLOG-POST-LIST:END -->
+Read my latest writing at [wsjwong.com](https://wsjwong.com).
