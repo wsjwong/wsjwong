@@ -28,7 +28,7 @@ I build products, then obsess over distribution: activation, retention, and meas
 - 📊 **research** — the data and Python behind my writing at wsjwong.com  
   https://github.com/wsjwong/research
 
-- 🔒 **privacy-settings-uk** — agent skill that checks ad tracking and data sharing across 30 UK service groups, without giving up your offers  
+- 🔒 **privacy-settings-uk** — agent skill for checking ad tracking and data sharing across 30 UK service groups  
   https://github.com/wsjwong/privacy-settings-uk
 
 - 🧾 **umami-cloud-import** — export Umami Cloud CSV and import into self-hosted Umami (Postgres/Neon)  
